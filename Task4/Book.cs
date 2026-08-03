@@ -9,7 +9,7 @@ internal class Book
 
     public int BookId {
         get { return bookId; } 
-        set { bookId = value; } 
+        init { bookId = value; } 
     }
     public string Title
     {

@@ -9,7 +9,7 @@ internal class Member
     public int MemberId
     {
         get { return memberId; }
-        set { memberId = value; }
+        init { memberId = value; }
     }
     public string Name
     {

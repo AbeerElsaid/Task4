@@ -9,7 +9,7 @@ internal class Librarian
     public int LibrarianId
     {
         get { return librarianId; }
-        set { librarianId = value; }
+        init { librarianId = value; }
     }
     public string Name
     {
